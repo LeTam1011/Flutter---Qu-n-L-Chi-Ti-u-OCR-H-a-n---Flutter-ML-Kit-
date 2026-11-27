@@ -13,4 +13,6 @@ android/key.properties
 .vscode/
 *.iml
 output/screenshots/*.png
+output/sites/
+sites/expense-lens-demo/
 
